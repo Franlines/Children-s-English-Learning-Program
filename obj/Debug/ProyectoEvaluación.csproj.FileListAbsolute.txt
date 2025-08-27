@@ -1,0 +1,108 @@
+C:\Users\fmmartin\source\repos\ProyectoEvaluación\ProyectoEvaluación\bin\Debug\ProyectoEvaluación.exe.config
+C:\Users\fmmartin\source\repos\ProyectoEvaluación\ProyectoEvaluación\bin\Debug\ProyectoEvaluación.exe
+C:\Users\fmmartin\source\repos\ProyectoEvaluación\ProyectoEvaluación\bin\Debug\ProyectoEvaluación.pdb
+C:\Users\fmmartin\source\repos\ProyectoEvaluación\ProyectoEvaluación\obj\Debug\ProyectoEvaluación.csproj.AssemblyReference.cache
+C:\Users\fmmartin\source\repos\ProyectoEvaluación\ProyectoEvaluación\obj\Debug\MainWindow.g.cs
+C:\Users\fmmartin\source\repos\ProyectoEvaluación\ProyectoEvaluación\obj\Debug\App.g.cs
+C:\Users\fmmartin\source\repos\ProyectoEvaluación\ProyectoEvaluación\obj\Debug\ProyectoEvaluación_MarkupCompile.cache
+C:\Users\fmmartin\source\repos\ProyectoEvaluación\ProyectoEvaluación\obj\Debug\ProyectoEvaluación_MarkupCompile.lref
+C:\Users\fmmartin\source\repos\ProyectoEvaluación\ProyectoEvaluación\obj\Debug\MainWindow.baml
+C:\Users\fmmartin\source\repos\ProyectoEvaluación\ProyectoEvaluación\obj\Debug\ProyectoEvaluación.g.resources
+C:\Users\fmmartin\source\repos\ProyectoEvaluación\ProyectoEvaluación\obj\Debug\ProyectoEvaluación.Properties.Resources.resources
+C:\Users\fmmartin\source\repos\ProyectoEvaluación\ProyectoEvaluación\obj\Debug\ProyectoEvaluación.csproj.GenerateResource.cache
+C:\Users\fmmartin\source\repos\ProyectoEvaluación\ProyectoEvaluación\obj\Debug\ProyectoEvaluación.csproj.CoreCompileInputs.cache
+C:\Users\fmmartin\source\repos\ProyectoEvaluación\ProyectoEvaluación\obj\Debug\ProyectoEvaluación.exe
+C:\Users\fmmartin\source\repos\ProyectoEvaluación\ProyectoEvaluación\obj\Debug\ProyectoEvaluación.pdb
+C:\Users\fmmartin\source\repos\ProyectoEvaluación\ProyectoEvaluación\obj\Debug\Pages\Pagina Inicial.g.cs
+C:\Users\fmmartin\source\repos\ProyectoEvaluación\ProyectoEvaluación\obj\Debug\Pages\Pagina Inicial.baml
+C:\Users\fmmartin\source\repos\ProyectoEvaluación\ProyectoEvaluación\obj\Debug\Pages\PaginaInicial2.g.cs
+C:\Users\fmmartin\source\repos\ProyectoEvaluación\ProyectoEvaluación\obj\Debug\Pages\PaginaInicial2.baml
+C:\Users\fmmartin\source\repos\ProyectoEvaluación\ProyectoEvaluación\obj\Debug\App.baml
+C:\Users\fmmartin\source\repos\ProyectoEvaluación\ProyectoEvaluación\obj\Debug\Pages\Colores1.g.cs
+C:\Users\fmmartin\source\repos\ProyectoEvaluación\ProyectoEvaluación\obj\Debug\Pages\Colores1.baml
+C:\Users\fmmartin\source\repos\ProyectoEvaluación\ProyectoEvaluación\obj\Debug\Pages\Colores2.g.cs
+C:\Users\fmmartin\source\repos\ProyectoEvaluación\ProyectoEvaluación\obj\Debug\Pages\Colores2.baml
+C:\Users\fmmartin\source\repos\ProyectoEvaluación\ProyectoEvaluación\obj\Debug\Pages\Colores3.g.cs
+C:\Users\fmmartin\source\repos\ProyectoEvaluación\ProyectoEvaluación\obj\Debug\Pages\Colores3.baml
+C:\Users\fmmartin\source\repos\ProyectoEvaluación\ProyectoEvaluación\obj\Debug\Pages\ResultadoColores.g.cs
+C:\Users\fmmartin\source\repos\ProyectoEvaluación\ProyectoEvaluación\obj\Debug\Pages\ResultadoColores.baml
+C:\Users\fmmartin\source\repos\ProyectoEvaluación\ProyectoEvaluación\obj\Debug\Pages\Numeros Inicio.g.cs
+C:\Users\fmmartin\source\repos\ProyectoEvaluación\ProyectoEvaluación\obj\Debug\Pages\Numeros Inicio.baml
+C:\Users\fmmartin\source\repos\ProyectoEvaluación\ProyectoEvaluación\obj\Debug\Pages\Numeros1.g.cs
+C:\Users\fmmartin\source\repos\ProyectoEvaluación\ProyectoEvaluación\obj\Debug\Pages\Numeros1.baml
+C:\Users\Fran\OneDrive\Desktop\ProyectoEvaluación Diseño 2\ProyectoEvaluación\bin\Debug\ProyectoEvaluación.exe.config
+C:\Users\Fran\OneDrive\Desktop\ProyectoEvaluación Diseño 2\ProyectoEvaluación\bin\Debug\ProyectoEvaluación.exe
+C:\Users\Fran\OneDrive\Desktop\ProyectoEvaluación Diseño 2\ProyectoEvaluación\bin\Debug\ProyectoEvaluación.pdb
+C:\Users\Fran\OneDrive\Desktop\ProyectoEvaluación Diseño 2\ProyectoEvaluación\obj\Debug\ProyectoEvaluación.csproj.AssemblyReference.cache
+C:\Users\Fran\OneDrive\Desktop\ProyectoEvaluación Diseño 2\ProyectoEvaluación\obj\Debug\App.baml
+C:\Users\Fran\OneDrive\Desktop\ProyectoEvaluación Diseño 2\ProyectoEvaluación\obj\Debug\MainWindow.g.cs
+C:\Users\Fran\OneDrive\Desktop\ProyectoEvaluación Diseño 2\ProyectoEvaluación\obj\Debug\Pages\Colores1.g.cs
+C:\Users\Fran\OneDrive\Desktop\ProyectoEvaluación Diseño 2\ProyectoEvaluación\obj\Debug\Pages\Colores2.g.cs
+C:\Users\Fran\OneDrive\Desktop\ProyectoEvaluación Diseño 2\ProyectoEvaluación\obj\Debug\Pages\Colores3.g.cs
+C:\Users\Fran\OneDrive\Desktop\ProyectoEvaluación Diseño 2\ProyectoEvaluación\obj\Debug\Pages\Numeros Inicio.g.cs
+C:\Users\Fran\OneDrive\Desktop\ProyectoEvaluación Diseño 2\ProyectoEvaluación\obj\Debug\Pages\Numeros1.g.cs
+C:\Users\Fran\OneDrive\Desktop\ProyectoEvaluación Diseño 2\ProyectoEvaluación\obj\Debug\Pages\Pagina Inicial.g.cs
+C:\Users\Fran\OneDrive\Desktop\ProyectoEvaluación Diseño 2\ProyectoEvaluación\obj\Debug\Pages\ResultadoColores.g.cs
+C:\Users\Fran\OneDrive\Desktop\ProyectoEvaluación Diseño 2\ProyectoEvaluación\obj\Debug\App.g.cs
+C:\Users\Fran\OneDrive\Desktop\ProyectoEvaluación Diseño 2\ProyectoEvaluación\obj\Debug\ProyectoEvaluación_MarkupCompile.cache
+C:\Users\Fran\OneDrive\Desktop\ProyectoEvaluación Diseño 2\ProyectoEvaluación\obj\Debug\ProyectoEvaluación_MarkupCompile.lref
+C:\Users\Fran\OneDrive\Desktop\ProyectoEvaluación Diseño 2\ProyectoEvaluación\obj\Debug\MainWindow.baml
+C:\Users\Fran\OneDrive\Desktop\ProyectoEvaluación Diseño 2\ProyectoEvaluación\obj\Debug\Pages\Colores1.baml
+C:\Users\Fran\OneDrive\Desktop\ProyectoEvaluación Diseño 2\ProyectoEvaluación\obj\Debug\Pages\Colores2.baml
+C:\Users\Fran\OneDrive\Desktop\ProyectoEvaluación Diseño 2\ProyectoEvaluación\obj\Debug\Pages\Colores3.baml
+C:\Users\Fran\OneDrive\Desktop\ProyectoEvaluación Diseño 2\ProyectoEvaluación\obj\Debug\Pages\Numeros Inicio.baml
+C:\Users\Fran\OneDrive\Desktop\ProyectoEvaluación Diseño 2\ProyectoEvaluación\obj\Debug\Pages\Numeros1.baml
+C:\Users\Fran\OneDrive\Desktop\ProyectoEvaluación Diseño 2\ProyectoEvaluación\obj\Debug\Pages\Pagina Inicial.baml
+C:\Users\Fran\OneDrive\Desktop\ProyectoEvaluación Diseño 2\ProyectoEvaluación\obj\Debug\Pages\ResultadoColores.baml
+C:\Users\Fran\OneDrive\Desktop\ProyectoEvaluación Diseño 2\ProyectoEvaluación\obj\Debug\ProyectoEvaluación.g.resources
+C:\Users\Fran\OneDrive\Desktop\ProyectoEvaluación Diseño 2\ProyectoEvaluación\obj\Debug\ProyectoEvaluación.Properties.Resources.resources
+C:\Users\Fran\OneDrive\Desktop\ProyectoEvaluación Diseño 2\ProyectoEvaluación\obj\Debug\ProyectoEvaluación.csproj.GenerateResource.cache
+C:\Users\Fran\OneDrive\Desktop\ProyectoEvaluación Diseño 2\ProyectoEvaluación\obj\Debug\ProyectoEvaluación.csproj.CoreCompileInputs.cache
+C:\Users\Fran\OneDrive\Desktop\ProyectoEvaluación Diseño 2\ProyectoEvaluación\obj\Debug\ProyectoEvaluación.exe
+C:\Users\Fran\OneDrive\Desktop\ProyectoEvaluación Diseño 2\ProyectoEvaluación\obj\Debug\ProyectoEvaluación.pdb
+C:\Users\Fran\OneDrive\Desktop\ProyectoEvaluación Diseño 2\ProyectoEvaluación\obj\Debug\Pages\Numeros2.g.cs
+C:\Users\Fran\OneDrive\Desktop\ProyectoEvaluación Diseño 2\ProyectoEvaluación\obj\Debug\Pages\Colores Inicio.g.cs
+C:\Users\Fran\OneDrive\Desktop\ProyectoEvaluación Diseño 2\ProyectoEvaluación\obj\Debug\Pages\Numeros2.baml
+C:\Users\Fran\OneDrive\Desktop\ProyectoEvaluación Diseño 2\ProyectoEvaluación\obj\Debug\Pages\Colores Inicio.baml
+C:\Users\Fran\OneDrive\Desktop\ProyectoEvaluación Diseño 2\ProyectoEvaluación\obj\Debug\ProyectoEvaluación_Content.g.cs
+C:\Users\Fran\OneDrive\Desktop\ProyectoEvaluación Diseño 2\ProyectoEvaluación\bin\Debug\music\music.mp3
+E:\Proyectos\ProyectoEvaluación Diseño\ProyectoEvaluación\bin\Debug\music\music.mp3
+E:\Proyectos\ProyectoEvaluación Diseño\ProyectoEvaluación\bin\Debug\ProyectoEvaluación.exe.config
+E:\Proyectos\ProyectoEvaluación Diseño\ProyectoEvaluación\bin\Debug\ProyectoEvaluación.exe
+E:\Proyectos\ProyectoEvaluación Diseño\ProyectoEvaluación\bin\Debug\ProyectoEvaluación.pdb
+E:\Proyectos\ProyectoEvaluación Diseño\ProyectoEvaluación\obj\Debug\ProyectoEvaluación.csproj.AssemblyReference.cache
+E:\Proyectos\ProyectoEvaluación Diseño\ProyectoEvaluación\obj\Debug\App.baml
+E:\Proyectos\ProyectoEvaluación Diseño\ProyectoEvaluación\obj\Debug\MainWindow.g.cs
+E:\Proyectos\ProyectoEvaluación Diseño\ProyectoEvaluación\obj\Debug\Pages\Colores1.g.cs
+E:\Proyectos\ProyectoEvaluación Diseño\ProyectoEvaluación\obj\Debug\Pages\Colores2.g.cs
+E:\Proyectos\ProyectoEvaluación Diseño\ProyectoEvaluación\obj\Debug\Pages\Colores3.g.cs
+E:\Proyectos\ProyectoEvaluación Diseño\ProyectoEvaluación\obj\Debug\Pages\Numeros Inicio.g.cs
+E:\Proyectos\ProyectoEvaluación Diseño\ProyectoEvaluación\obj\Debug\Pages\Numeros1.g.cs
+E:\Proyectos\ProyectoEvaluación Diseño\ProyectoEvaluación\obj\Debug\Pages\Numeros2.g.cs
+E:\Proyectos\ProyectoEvaluación Diseño\ProyectoEvaluación\obj\Debug\Pages\Pagina Inicial.g.cs
+E:\Proyectos\ProyectoEvaluación Diseño\ProyectoEvaluación\obj\Debug\Pages\Colores Inicio.g.cs
+E:\Proyectos\ProyectoEvaluación Diseño\ProyectoEvaluación\obj\Debug\Pages\ResultadoColores.g.cs
+E:\Proyectos\ProyectoEvaluación Diseño\ProyectoEvaluación\obj\Debug\App.g.cs
+E:\Proyectos\ProyectoEvaluación Diseño\ProyectoEvaluación\obj\Debug\ProyectoEvaluación_Content.g.cs
+E:\Proyectos\ProyectoEvaluación Diseño\ProyectoEvaluación\obj\Debug\ProyectoEvaluación_MarkupCompile.cache
+E:\Proyectos\ProyectoEvaluación Diseño\ProyectoEvaluación\obj\Debug\ProyectoEvaluación_MarkupCompile.lref
+E:\Proyectos\ProyectoEvaluación Diseño\ProyectoEvaluación\obj\Debug\MainWindow.baml
+E:\Proyectos\ProyectoEvaluación Diseño\ProyectoEvaluación\obj\Debug\Pages\Colores1.baml
+E:\Proyectos\ProyectoEvaluación Diseño\ProyectoEvaluación\obj\Debug\Pages\Colores2.baml
+E:\Proyectos\ProyectoEvaluación Diseño\ProyectoEvaluación\obj\Debug\Pages\Colores3.baml
+E:\Proyectos\ProyectoEvaluación Diseño\ProyectoEvaluación\obj\Debug\Pages\Numeros Inicio.baml
+E:\Proyectos\ProyectoEvaluación Diseño\ProyectoEvaluación\obj\Debug\Pages\Numeros1.baml
+E:\Proyectos\ProyectoEvaluación Diseño\ProyectoEvaluación\obj\Debug\Pages\Numeros2.baml
+E:\Proyectos\ProyectoEvaluación Diseño\ProyectoEvaluación\obj\Debug\Pages\Pagina Inicial.baml
+E:\Proyectos\ProyectoEvaluación Diseño\ProyectoEvaluación\obj\Debug\Pages\Colores Inicio.baml
+E:\Proyectos\ProyectoEvaluación Diseño\ProyectoEvaluación\obj\Debug\Pages\ResultadoColores.baml
+E:\Proyectos\ProyectoEvaluación Diseño\ProyectoEvaluación\obj\Debug\ProyectoEvaluación.g.resources
+E:\Proyectos\ProyectoEvaluación Diseño\ProyectoEvaluación\obj\Debug\ProyectoEvaluación.Properties.Resources.resources
+E:\Proyectos\ProyectoEvaluación Diseño\ProyectoEvaluación\obj\Debug\ProyectoEvaluación.csproj.GenerateResource.cache
+E:\Proyectos\ProyectoEvaluación Diseño\ProyectoEvaluación\obj\Debug\ProyectoEvaluación.csproj.CoreCompileInputs.cache
+E:\Proyectos\ProyectoEvaluación Diseño\ProyectoEvaluación\obj\Debug\ProyectoEvaluación.exe
+E:\Proyectos\ProyectoEvaluación Diseño\ProyectoEvaluación\obj\Debug\ProyectoEvaluación.pdb
+E:\Proyectos\ProyectoEvaluación Diseño\ProyectoEvaluación\obj\Debug\Pages\Numeros3.g.cs
+E:\Proyectos\ProyectoEvaluación Diseño\ProyectoEvaluación\obj\Debug\Pages\Numeros3.baml
+E:\Proyectos\ProyectoEvaluación Diseño\ProyectoEvaluación\obj\Debug\Pages\Resultado Matematicas.g.cs
+E:\Proyectos\ProyectoEvaluación Diseño\ProyectoEvaluación\obj\Debug\Pages\Resultado Matematicas.baml

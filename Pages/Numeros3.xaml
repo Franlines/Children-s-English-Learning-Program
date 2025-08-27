@@ -1,0 +1,232 @@
+﻿<Page x:Class="ProyectoEvaluación.Pages.Numeros3"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:ProyectoEvaluación.Pages"
+      mc:Ignorable="d" 
+      Title="Numeros3" Style="{DynamicResource NumerosPages}">
+
+    <StackPanel>
+        <ProgressBar Value="66.6"/>
+        <Image Grid.Row="1" HorizontalAlignment="Center" Height="172" VerticalAlignment="Top" Width="428" Source="/Source/Images/Carrera.png" RenderTransformOrigin="0.602,0.393" Margin="0,13,0,0" >
+            <Image.RenderTransform>
+                <TransformGroup>
+                    <ScaleTransform ScaleY="1" ScaleX="1.97"/>
+                    <SkewTransform/>
+                    <RotateTransform/>
+                    <TranslateTransform X="42.346"/>
+                </TransformGroup>
+            </Image.RenderTransform>
+        </Image>
+
+        <Grid Grid.Row="2" Height="415">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition/>
+                <ColumnDefinition/>
+                <ColumnDefinition/>
+            </Grid.ColumnDefinitions>
+            <Grid.RowDefinitions>
+                <RowDefinition/>
+                <RowDefinition/>
+                <RowDefinition/>
+                <RowDefinition/>
+                <RowDefinition/>
+            </Grid.RowDefinitions>
+            <TextBlock Grid.Column="0" Grid.Row="0" Text="Vera" HorizontalAlignment="Left" VerticalAlignment="Center" Margin="32,0,0,0" />
+            <TextBox x:Name="ninth" Grid.Column="0" Grid.Row="0" TextWrapping="Wrap" Text="" Width="190" HorizontalAlignment="Left" Margin="100,18,0,18" TextAlignment="Center" FontSize="25"  TextChanged="myTextBoxChanged"/>
+
+            <TextBlock Grid.Column="0" Grid.Row="1" Text="Eva" HorizontalAlignment="Left" VerticalAlignment="Center" Margin="32,0,0,0" />
+            <TextBox x:Name="eighth" Grid.Column="0" Grid.Row="1" TextWrapping="Wrap" Text="" Width="190" HorizontalAlignment="Left" Margin="100,18,0,18" TextAlignment="Center" FontSize="25"  TextChanged="myTextBoxChanged"/>
+
+            <TextBlock Grid.Column="0" Grid.Row="2" Text="Carmen" HorizontalAlignment="Left" VerticalAlignment="Center" Margin="15,0,0,0" />
+            <TextBox x:Name="sixth" Grid.Column="0" Grid.Row="2" TextWrapping="Wrap" Text="" Width="190" HorizontalAlignment="Left" Margin="100,18,0,18" TextAlignment="Center" FontSize="25"  TextChanged="myTextBoxChanged"/>
+
+            <TextBlock Grid.Column="0" Grid.Row="3" Text="Mar" HorizontalAlignment="Left" VerticalAlignment="Center" Margin="32,0,0,0" />
+            <TextBox x:Name="fourth" Grid.Column="0" Grid.Row="3" TextWrapping="Wrap" Text="" Width="190" HorizontalAlignment="Left" Margin="100,18,0,18" TextAlignment="Center" FontSize="25"  TextChanged="myTextBoxChanged"/>
+
+            <TextBlock Grid.Column="0" Grid.Row="4" Text="Pili" HorizontalAlignment="Left" VerticalAlignment="Center" Margin="32,0,0,0" />
+            <TextBox x:Name="third" Grid.Column="0" Grid.Row="4" TextWrapping="Wrap" Text="" Width="190" HorizontalAlignment="Left" Margin="100,18,0,18" TextAlignment="Center" FontSize="25"  TextChanged="myTextBoxChanged"/>
+
+            <TextBlock Grid.Column="1" Grid.Row="0" Text="Luca" HorizontalAlignment="Left" VerticalAlignment="Center" Margin="32,0,0,0" />
+            <TextBox x:Name="tenth" Grid.Column="1" Grid.Row="0" TextWrapping="Wrap" Text="" Width="190" HorizontalAlignment="Left" Margin="100,18,0,18" TextAlignment="Center" FontSize="25"  TextChanged="myTextBoxChanged"/>
+
+            <TextBlock Grid.Column="1" Grid.Row="1" Text="Rafa" HorizontalAlignment="Left" VerticalAlignment="Center" Margin="32,0,0,0" />
+            <TextBox x:Name="seventh" Grid.Column="1" Grid.Row="1" TextWrapping="Wrap" Text="" Width="190" HorizontalAlignment="Left" Margin="100,18,0,18" TextAlignment="Center" FontSize="25"  TextChanged="myTextBoxChanged"/>
+
+            <TextBlock Grid.Column="1" Grid.Row="2" Text="Chus" HorizontalAlignment="Left" VerticalAlignment="Center" Margin="32,0,0,0" />
+            <TextBox x:Name="second" Grid.Column="1" Grid.Row="2" TextWrapping="Wrap" Text="" Width="190" HorizontalAlignment="Left" Margin="100,18,0,18" TextAlignment="Center" FontSize="25"  TextChanged="myTextBoxChanged"/>
+
+            <TextBlock Grid.Column="1" Grid.Row="3" Text="Lola" HorizontalAlignment="Left" VerticalAlignment="Center" Margin="32,0,0,0" />
+            <TextBox x:Name="first" Grid.Column="1" Grid.Row="3" TextWrapping="Wrap" Text="" Width="190" HorizontalAlignment="Left" Margin="100,18,0,18" TextAlignment="Center" FontSize="25"  TextChanged="myTextBoxChanged"/>
+
+            <TextBlock Grid.Column="1" Grid.Row="4" Text="Agu" HorizontalAlignment="Left" VerticalAlignment="Center" Margin="32,0,0,0" />
+            <TextBox x:Name="fifth" Grid.Column="1" Grid.Row="4" TextWrapping="Wrap" Text="" Width="190" HorizontalAlignment="Left" Margin="100,18,0,18" TextAlignment="Center" FontSize="25"  TextChanged="myTextBoxChanged"/>
+
+            <FlowDocumentReader x:Name="flowDocumentReader" Grid.Column="2" Grid.Row="0" Grid.RowSpan="5" IsEnabled="False" Margin="0,0,0,-248">
+                <FlowDocument>
+                    <FlowDocument.Resources>
+                        <!--Estilo para Títulos-->
+                        <Style x:Key="Tittle" TargetType="{x:Type Paragraph}">
+                            <Setter Property="FontFamily" Value="Arial"/>
+                            <Setter Property="FontSize" Value="26"/>
+                            <Setter Property="FontWeight" Value="UltraBold"/>
+                            <Setter Property="TextAlignment" Value="Center"/>
+                        </Style>
+
+                        <!--Estilo para el texto normal-->
+                        <Style x:Key="NormalText" TargetType="{x:Type Paragraph}">
+                            <Setter Property="FontFamily" Value="Arial"/>
+                            <Setter Property="FontSize" Value="19"/>
+                        </Style>
+                    </FlowDocument.Resources>
+
+
+                    <!--INICIO DEL DOCUMENTO-->
+                    <Paragraph Style="{StaticResource Tittle}" BorderThickness="0,4,0,0">
+                        <Run Text="Order Numbers"/>
+                    </Paragraph>
+                    <Table >
+                        <TableRowGroup>
+                            <TableRow>
+                                <TableCell BorderBrush="Black" BorderThickness="1" >
+                                    <Paragraph Style="{StaticResource NormalText}" FontWeight="Bold" TextAlignment="Center">
+                                        <Run Text="Primero"/>
+                                    </Paragraph>
+                                </TableCell>
+                                <TableCell BorderBrush="Black" BorderThickness="1">
+                                    <Paragraph Style="{StaticResource NormalText}" FontWeight="Bold" TextAlignment="Center">
+                                        <Run Text="First"/>
+                                    </Paragraph>
+                                </TableCell>
+                            </TableRow>
+                            <TableRow>
+                                <TableCell BorderBrush="Black" BorderThickness="1" >
+                                    <Paragraph Style="{StaticResource NormalText}" FontWeight="Bold" TextAlignment="Center">
+                                        <Run Text="Segundo"/>
+                                    </Paragraph>
+                                </TableCell>
+                                <TableCell BorderBrush="Black" BorderThickness="1">
+                                    <Paragraph Style="{StaticResource NormalText}" FontWeight="Bold" TextAlignment="Center">
+                                        <Run Text="Second"/>
+                                    </Paragraph>
+                                </TableCell>
+                            </TableRow>
+                            <TableRow>
+                                <TableCell BorderBrush="Black" BorderThickness="1" >
+                                    <Paragraph Style="{StaticResource NormalText}" FontWeight="Bold" TextAlignment="Center">
+                                        <Run Text="Tercero"/>
+                                    </Paragraph>
+                                </TableCell>
+                                <TableCell BorderBrush="Black" BorderThickness="1">
+                                    <Paragraph Style="{StaticResource NormalText}" FontWeight="Bold" TextAlignment="Center">
+                                        <Run Text="Third"/>
+                                    </Paragraph>
+                                </TableCell>
+                            </TableRow>
+                            <TableRow>
+                                <TableCell BorderBrush="Black" BorderThickness="1" >
+                                    <Paragraph Style="{StaticResource NormalText}" FontWeight="Bold" TextAlignment="Center">
+                                        <Run Text="Cuarto"/>
+                                    </Paragraph>
+                                </TableCell>
+                                <TableCell BorderBrush="Black" BorderThickness="1">
+                                    <Paragraph Style="{StaticResource NormalText}" FontWeight="Bold" TextAlignment="Center">
+                                        <Run Text="Fourth"/>
+                                    </Paragraph>
+                                </TableCell>
+                            </TableRow>
+                            <TableRow>
+                                <TableCell BorderBrush="Black" BorderThickness="1" >
+                                    <Paragraph Style="{StaticResource NormalText}" FontWeight="Bold" TextAlignment="Center">
+                                        <Run Text="Quinto"/>
+                                    </Paragraph>
+                                </TableCell>
+                                <TableCell BorderBrush="Black" BorderThickness="1">
+                                    <Paragraph Style="{StaticResource NormalText}" FontWeight="Bold" TextAlignment="Center">
+                                        <Run Text="Fifth"/>
+                                    </Paragraph>
+                                </TableCell>
+                            </TableRow>
+                            <TableRow>
+                                <TableCell BorderBrush="Black" BorderThickness="1" >
+                                    <Paragraph Style="{StaticResource NormalText}" FontWeight="Bold" TextAlignment="Center">
+                                        <Run Text="Sexto"/>
+                                    </Paragraph>
+                                </TableCell>
+                                <TableCell BorderBrush="Black" BorderThickness="1">
+                                    <Paragraph Style="{StaticResource NormalText}" FontWeight="Bold" TextAlignment="Center">
+                                        <Run Text="Sixth"/>
+                                    </Paragraph>
+                                </TableCell>
+                            </TableRow>
+                            <TableRow>
+                                <TableCell BorderBrush="Black" BorderThickness="1" >
+                                    <Paragraph Style="{StaticResource NormalText}" FontWeight="Bold" TextAlignment="Center">
+                                        <Run Text="Septimo"/>
+                                    </Paragraph>
+                                </TableCell>
+                                <TableCell BorderBrush="Black" BorderThickness="1">
+                                    <Paragraph Style="{StaticResource NormalText}" FontWeight="Bold" TextAlignment="Center">
+                                        <Run Text="Seventh"/>
+                                    </Paragraph>
+                                </TableCell>
+                            </TableRow>
+                            <TableRow>
+                                <TableCell BorderBrush="Black" BorderThickness="1" >
+                                    <Paragraph Style="{StaticResource NormalText}" FontWeight="Bold" TextAlignment="Center">
+                                        <Run Text="Octavo"/>
+                                    </Paragraph>
+                                </TableCell>
+                                <TableCell BorderBrush="Black" BorderThickness="1">
+                                    <Paragraph Style="{StaticResource NormalText}" FontWeight="Bold" TextAlignment="Center">
+                                        <Run Text="Eighth"/>
+                                    </Paragraph>
+                                </TableCell>
+                            </TableRow>
+                            <TableRow>
+                                <TableCell BorderBrush="Black" BorderThickness="1" >
+                                    <Paragraph Style="{StaticResource NormalText}" FontWeight="Bold" TextAlignment="Center">
+                                        <Run Text="Noveno"/>
+                                    </Paragraph>
+                                </TableCell>
+                                <TableCell BorderBrush="Black" BorderThickness="1">
+                                    <Paragraph Style="{StaticResource NormalText}" FontWeight="Bold" TextAlignment="Center">
+                                        <Run Text="Ninth"/>
+                                    </Paragraph>
+                                </TableCell>
+                            </TableRow>
+                            <TableRow>
+                                <TableCell BorderBrush="Black" BorderThickness="1" >
+                                    <Paragraph Style="{StaticResource NormalText}" FontWeight="Bold" TextAlignment="Center">
+                                        <Run Text="Décimo"/>
+                                    </Paragraph>
+                                </TableCell>
+                                <TableCell BorderBrush="Black" BorderThickness="1">
+                                    <Paragraph Style="{StaticResource NormalText}" FontWeight="Bold" TextAlignment="Center">
+                                        <Run Text="Tenth"/>
+                                    </Paragraph>
+                                </TableCell>
+                            </TableRow>
+                        </TableRowGroup>
+                    </Table>
+                </FlowDocument>
+            </FlowDocumentReader>
+
+        </Grid>
+        <Grid x:Name="grid" Height="109" Margin="0,25,0,0">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition></ColumnDefinition>
+                <ColumnDefinition></ColumnDefinition>
+                <ColumnDefinition></ColumnDefinition>
+            </Grid.ColumnDefinitions>
+            <Button Content="Volver a &#x0a;empezar" Grid.Column="0" Height="{Binding ActualHeight, ElementName=grid, Mode=OneWay}" Click="ReiniciarNumero"  Style="{StaticResource CustomButton}"/>
+            <Expander Header="Ayuda" Grid.Column="1" HorizontalAlignment="Center" Width="280" FontSize="20" Background="#FFDAD8D8">
+                <Grid Background="#FFE5E5E5">
+                    <TextBox Text="Escribe la posición &#x0a; de cada uno." TextAlignment="Center"/>
+                </Grid>
+            </Expander>
+            <Button Content="Reiniciar" Grid.Column="2" Height="{Binding ActualHeight, ElementName=grid, Mode=OneWay}" Background="#FFCFD2D4" Click="Reiniciar"  Style="{StaticResource CustomButton}"></Button>
+        </Grid>
+    </StackPanel>
+</Page>

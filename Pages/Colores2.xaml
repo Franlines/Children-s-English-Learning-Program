@@ -1,0 +1,78 @@
+﻿<Page x:Class="ProyectoEvaluación.Pages.Colores2"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:ProyectoEvaluación.Pages"
+      mc:Ignorable="d" 
+      Title="Colores2" Style="{DynamicResource ColoresPages}" >
+    <StackPanel>
+        <ProgressBar Value="33" Margin="0,20,0,20"/>
+        <TextBlock TextWrapping="Wrap" Text="Rellena los huecos" TextAlignment="Center" Height="71" Style="{DynamicResource TextoPreguntas}"/>
+        <Image Source="/Source/Images/Objetos.png" RenderTransformOrigin="0.5,0.5" Height="247" Width="331">
+            <Image.LayoutTransform>
+                <TransformGroup>
+                    <ScaleTransform ScaleY="1" ScaleX="2"/>
+                    <SkewTransform/>
+                    <RotateTransform/>
+                    <TranslateTransform/>
+                </TransformGroup>
+            </Image.LayoutTransform>
+            <Image.RenderTransform>
+                <TransformGroup>
+                    <ScaleTransform/>
+                    <SkewTransform/>
+                    <RotateTransform/>
+                    <TranslateTransform X="0"/>
+                </TransformGroup>
+            </Image.RenderTransform>
+        </Image>
+        <Grid Height="307">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="267*"/>
+                <RowDefinition Height="63*"/>
+            </Grid.RowDefinitions>
+
+            <WrapPanel Grid.Row="0" VerticalAlignment="Center" HorizontalAlignment="Center" Height="252" Width="714">
+                <!-- Parte de texto inicial -->
+                <TextBlock Text="El coche es de color "  Width="480" Margin="0,10,0,10" Style="{DynamicResource TextoRespuestas}"/>
+                <ComboBox x:Name="Red" Width="160" Height="60" SelectionChanged="ComboBox_SelectionChanged" Margin="0,10,0,10" FontSize="25">
+                    <ComboBoxItem Content="Red"/>
+                    <ComboBoxItem Content="Blue"/>
+                    <ComboBoxItem Content="Brown"/>
+                </ComboBox>
+                <TextBlock Text="La gorra es de color " Style="{DynamicResource TextoRespuestas}" Width="480" Margin="0,10,0,10" />
+                <ComboBox x:Name="Brown" Width="160" Height="60" SelectionChanged="ComboBox_SelectionChanged" Margin="0,10,0,10" FontSize="25">
+                    <ComboBoxItem Content="Red"/>
+                    <ComboBoxItem Content="Blue"/>
+                    <ComboBoxItem Content="Brown"/>
+                </ComboBox>
+                <!-- Segundo ComboBox para el color de la gorra -->
+
+                <TextBlock Text="La silla es de color " Style="{DynamicResource TextoRespuestas}" Width="480" Margin="0,10,0,10"/>
+
+                <!-- Tercer ComboBox para el color de la silla -->
+                <ComboBox x:Name="Blue" Width="160" Height="60" SelectionChanged="ComboBox_SelectionChanged" Margin="0,10,0,10" FontSize="25">
+                    <ComboBoxItem Content="Red"/>
+                    <ComboBoxItem Content="Blue"/>
+                    <ComboBoxItem Content="Brown"/>
+                </ComboBox>
+            </WrapPanel>
+            <TextBlock x:Name="ResultTextBlock" Grid.Row="1" TextAlignment="Center" FontSize="40"/>
+        </Grid>
+        <Grid x:Name="grid" Height="109">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition></ColumnDefinition>
+                <ColumnDefinition></ColumnDefinition>
+                <ColumnDefinition></ColumnDefinition>
+            </Grid.ColumnDefinitions>
+            <Button Content="Volver a &#x0a;empezar" Grid.Column="0" Height="{Binding ActualHeight, ElementName=grid, Mode=OneWay}" Click="ReiniciarColor"  Style="{StaticResource CustomButton}"/>
+            <Expander Header="Ayuda" Grid.Column="1" HorizontalAlignment="Center" Width="280" FontSize="20" Background="#FFDAD8D8">
+                <Grid Background="#FFE5E5E5">
+                    <TextBox Text="Haz clic en los rectangulos &#x0a; y elige el color correcto." TextAlignment="Center"/>
+                </Grid>
+            </Expander>
+            <Button Content="Reiniciar" Grid.Column="2" Height="{Binding ActualHeight, ElementName=grid, Mode=OneWay}" Background="#FFCFD2D4" Click="Reiniciar"  Style="{StaticResource CustomButton}"></Button>
+        </Grid>
+    </StackPanel>
+</Page>
